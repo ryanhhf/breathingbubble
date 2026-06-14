@@ -1,0 +1,2 @@
+import './style.css';
+let shrink=false; setInterval(()=>{ shrink=!shrink; document.getElementById('bubble').style.transform = shrink ? 'scale(1.8)' : 'scale(1)'; document.getElementById('msg').innerText = shrink ? 'Breathe Out' : 'Breathe In'; }, 4000); setTimeout(()=>document.getElementById('bubble').style.transform='scale(1.8)', 100);
